@@ -10,3 +10,41 @@
 // Three clicks: "Tickets left: 0", the button is disabled and says "Sold out".
 
 // your code
+const tLeft = document.getElementById("left");
+const btn = document.getElementById("buy");
+
+let cont = 3;
+
+btn.addEventListener("click", () => {
+        --cont;
+        tLeft.textContent= `Tickets left: ${cont}`;
+        if(cont === 0) {
+                btn.disabled = true;
+                tLeft.textContent= `Tickets left: 0`;
+                btn.textContent = "Sold out"
+        }
+       
+})
+
+
+// let cont = 3;
+
+// btn.addEventListener("click", () => {
+//     if(cont <= 0){
+//         btn.disabled = true;
+//         tLeft.textContent= `Tickets left: 0`;
+//         btn.textContent = "Sold out"
+        
+        
+//     }
+
+//     else{
+//         --cont;
+//         tLeft.textContent= `Tickets left: ${cont}`;
+//         if(cont === 0) {
+//                 btn.disabled = true;
+//                 tLeft.textContent= `Tickets left: 0`;
+//                 btn.textContent = "Sold out"
+//         }
+//     //    }
+// })
