@@ -26,25 +26,3 @@ btn.addEventListener("click", () => {
        
 })
 
-
-// let cont = 3;
-
-// btn.addEventListener("click", () => {
-//     if(cont <= 0){
-//         btn.disabled = true;
-//         tLeft.textContent= `Tickets left: 0`;
-//         btn.textContent = "Sold out"
-        
-        
-//     }
-
-//     else{
-//         --cont;
-//         tLeft.textContent= `Tickets left: ${cont}`;
-//         if(cont === 0) {
-//                 btn.disabled = true;
-//                 tLeft.textContent= `Tickets left: 0`;
-//                 btn.textContent = "Sold out"
-//         }
-//     //    }
-// })
