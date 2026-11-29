@@ -9,3 +9,12 @@
 // All three cards have a yellow background.
 
 // your code
+
+const cards = document.querySelectorAll(".card");
+
+
+for (const c of cards){
+    c.classList.add("highlight");
+};
+// حل اخر
+// cards.forEach(c =>  c.classList.add("highlight"));

@@ -9,3 +9,10 @@
 // After the click it shows "Hello, student!".
 
 // your code
+const btn = document.querySelector("#hello-btn");
+const mes = document.querySelector("#message");
+
+btn.addEventListener("click", () => {
+    mes.textContent = "Hello, student!";
+})
+

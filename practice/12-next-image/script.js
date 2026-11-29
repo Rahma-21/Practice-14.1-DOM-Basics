@@ -17,3 +17,48 @@ const images = [
 ];
 
 // your code
+const imgCh = document.getElementById("photo");
+const positionCh = document.getElementById("position");
+const btn = document.getElementById("next");
+
+let indx = images[0];
+let cont = 1;
+
+
+  btn.addEventListener("click", () => {
+    if (cont <= 2 ){
+      imgCh.src = images[cont].src;
+      imgCh.alt = images[cont].alt;
+      ++cont;
+      positionCh.textContent = `${cont} / 3`
+      }
+      
+      else { 
+      imgCh.src = images[0].src;
+      imgCh.alt = images[0].alt;
+      cont = 1;
+      positionCh.textContent = "1 / 3"}
+    })
+
+
+
+
+
+
+
+  // imgCh.src = "images/keyboard.svg";
+  //     imgCh.alt = "Mouse";
+
+
+//   if (cont <= 3 ){
+//   btn.addEventListener("click", () => {
+//       imgCh.src = images[cont].src;
+//       imgCh.alt = images[cont].alt;
+//       ++cont;
+//       positionCh.textContent = `${cont} / 3`
+      
+//     })
+// }
+
+// else { cont = 0;}
+

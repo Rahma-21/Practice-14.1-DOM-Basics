@@ -10,3 +10,13 @@
 // Click again: the page is light and the button says "Dark mode".
 
 // your code
+const mood = document.querySelector("body");
+const btn = document.getElementById("theme-btn");
+
+btn.addEventListener("click", () => {
+
+    mood.classList.toggle("dark");
+    if(mood.classList.contains("dark")) btn.textContent = "Light mode";
+    else {btn.textContent = "Dark mode" }
+
+})

@@ -10,3 +10,11 @@
 // The paragraph shows "Everything is cheaper this week".
 
 // your code
+
+const chHeaing = document.getElementById("title");
+chHeaing.textContent = "Summer Sale";
+
+const chParagraph = document.querySelector("#subtitle");
+chParagraph.textContent = "Everything is cheaper this week";
+
+// const chHeaing = document.getElementById("title").chHeaing.textContent = "Summer Sale";
